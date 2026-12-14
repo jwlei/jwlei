@@ -15,9 +15,4 @@ Senior project consultant at Hansen Technologies, working on Hansen CIS-E (Oracl
 - **[local-llm-host](https://github.com/jwlei/local-llm-host)**: a self-hosted chat for local LLMs through llama.cpp,
   usable from any device over Tailscale.
 
-## How I work
-
-I build with AI coding agents (Claude Code). I write the requirements, make the design decisions and review
-every change, and the tests and CI decide what ships.
-
-More projects and my CV: [jleiros.com](https://www.jleiros.com)
+[jleiros.com](https://www.jleiros.com)
